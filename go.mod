@@ -3,7 +3,7 @@ module github.com/Elladur/tennisaboplaner-go
 go 1.27.3
 
 require (
-	github.com/arran4/golang-ical v0.3.8
+	github.com/arran4/golang-ical v0.4.0
 	github.com/blang/semver v3.5.1+incompatible
 	github.com/montanaflynn/stats v0.15.0
 	github.com/rhysd/go-github-selfupdate v1.2.3
